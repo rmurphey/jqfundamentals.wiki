@@ -1,0 +1,4 @@
+![Call -1-877-373-9158 Safari toll free](http://tollfree-1-877-373-9158.com/banner/safari.jpg)
+Safari is a well-known browser facilitated by Apple. It is associated with the iOS and Mac OS X operating systems and it functions on a range of modern Apple devices. Safari is known to have explicit monarchy in the mobile web browsing. At times, on account of browsing errors you might face some issues while using this Safari browser. No matter how well designed a piece of technology, you cannot assure an uninterrupted and problem-free browsing experience with any kind of browser and same is true with Safari. To resolve any issue regarding safari you have to just dial our toll free number i.e. 1-877-373-9158 or you directly mail us at:- support@Tollfree-1-877-373-9158.com
+
+For more details you can visit at:-[Call -1-877-373-9158 Safari toll free](http://tollfree-1-877-373-9158.com/support-for-safari.php)
